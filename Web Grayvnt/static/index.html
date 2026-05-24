@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Gravynt — Equipo externo de producto y tecnología</title>
+<meta name="description" content="Gravynt es un equipo senior de producto y tecnología que se integra a tu compañía para escalar, optimizar y evolucionar tu ecosistema digital." />
+<meta property="og:title" content="Gravynt — Equipo externo de producto y tecnología" />
+<meta property="og:description" content="Equipo embebido que evoluciona tu ecosistema digital en modelo white-label." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="assets/gravynt-logo.png" type="image/png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient background -->
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-grad"></div>
+    <div class="ambient-grid"></div>
+    <div class="ambient-glow" id="ambientGlow"></div>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand" aria-label="Gravynt">
+        <span class="dot"><span class="dot-ping"></span><span class="dot-core"></span></span>
+        <img src="assets/gravynt-logo.png" alt="Gravynt" />
+      </a>
+      <nav class="nav-links">
+        <a href="#systems" data-i18n="nav.systems"></a>
+        <a href="#capabilities" data-i18n="nav.capabilities"></a>
+        <a href="#process" data-i18n="nav.process"></a>
+        <a href="#work" data-i18n="nav.work"></a>
+        <a href="#contact" data-i18n="nav.contact"></a>
+      </nav>
+      <div class="nav-right">
+        <div class="lang" role="group" aria-label="Language">
+          <button data-lang="es" class="lang-btn">ES</button>
+          <button data-lang="en" class="lang-btn">EN</button>
+          <button data-lang="pt" class="lang-btn">PT</button>
+        </div>
+        <a href="#contact" class="btn btn-primary nav-cta" data-i18n="nav.cta"></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" class="hero">
+    <canvas id="grv01" class="grv01"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal">
+      <span class="eyebrow"><span class="pulse-dot"></span><span data-i18n="hero.eyebrow"></span></span>
+      <h1 class="title">
+        <span data-i18n="hero.title.a"></span><br class="md-br" />
+        <span data-i18n="hero.title.b"></span><br class="md-br" />
+        <span class="text-gradient" data-i18n="hero.title.c"></span>
+      </h1>
+      <p class="hero-sub">
+        <span data-i18n="hero.sub.a"></span><br class="md-br" />
+        <span data-i18n="hero.sub.b"></span>
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary btn-lg" data-i18n="hero.cta.primary"></a>
+        <a href="#process" class="btn btn-ghost btn-lg"><span data-i18n="hero.cta.secondary"></span> ↗</a>
+      </div>
+    </div>
+    <div class="hero-scroll"><span>↓ </span><span data-i18n="hero.scroll"></span></div>
+  </section>
+
+  <!-- TRUST -->
+  <section id="trust" class="section">
+    <div class="grid-12">
+      <div class="col-5 reveal">
+        <p class="mono primary" data-i18n="trust.eyebrow"></p>
+        <h2 class="h2" data-i18n="trust.title"></h2>
+      </div>
+      <div class="col-7 reveal">
+        <p class="lead" data-i18n="trust.sub"></p>
+        <div class="trust-grid" id="trustGrid"></div>
+      </div>
+    </div>
+    <div class="ticker">
+      <div class="ticker-track" id="tickerTrack"></div>
+    </div>
+  </section>
+
+  <!-- CAPABILITIES -->
+  <section id="capabilities" class="section">
+    <div class="reveal">
+      <p class="mono primary" data-i18n="capabilities.eyebrow"></p>
+      <h2 class="h2" data-i18n="capabilities.title"></h2>
+      <p class="lead" data-i18n="capabilities.sub"></p>
+    </div>
+    <div class="cap-grid" id="capGrid"></div>
+  </section>
+
+  <!-- SYSTEMS -->
+  <section id="systems" class="section">
+    <div class="grid-12 end">
+      <div class="col-5 reveal">
+        <p class="mono primary" data-i18n="arch.eyebrow"></p>
+        <h2 class="h2" data-i18n="arch.title"></h2>
+        <p class="lead" data-i18n="arch.sub"></p>
+      </div>
+      <div class="col-7 reveal">
+        <div class="systemmap" id="systemMap">
+          <div class="sm-glow"></div>
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="edgeGrad" x1="0" x2="1">
+                <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.1" />
+                <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.1" />
+              </linearGradient>
+              <radialGradient id="nodeGrad">
+                <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <g id="smEdges"></g>
+            <g id="smNodes"></g>
+          </svg>
+          <div id="smLabels"></div>
+          <div class="sm-tag"><span class="dot-core"></span> GRV-01 · orchestrating</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT THINKING -->
+  <section class="section">
+    <div class="grid-12">
+      <div class="col-7 reveal">
+        <p class="mono primary" data-i18n="product.eyebrow"></p>
+        <h2 class="h2" data-i18n="product.title"></h2>
+        <p class="lead" data-i18n="product.p1"></p>
+      </div>
+      <div class="col-5 bullets" id="bullets"></div>
+    </div>
+  </section>
+
+  <!-- SNAPSHOTS -->
+  <section id="work" class="section">
+    <div class="reveal">
+      <p class="mono primary" data-i18n="snapshots.eyebrow"></p>
+      <h2 class="h2" data-i18n="snapshots.title"></h2>
+    </div>
+    <div class="snap-grid" id="snapGrid"></div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="section">
+    <div class="reveal">
+      <p class="mono primary" data-i18n="process.eyebrow"></p>
+      <h2 class="h2" data-i18n="process.title"></h2>
+    </div>
+    <div class="marquee">
+      <div class="marquee-track" id="processTrack"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="contact-ambient"></div>
+    <div class="grid-12">
+      <div class="col-5 reveal">
+        <p class="mono primary" data-i18n="contact.eyebrow"></p>
+        <h2 class="h1-final" data-i18n="final.title"></h2>
+        <p class="lead" data-i18n="contact.sub"></p>
+        <div class="mail-tag"><span class="dot-core"></span> hello.gravynt@gmail.com</div>
+      </div>
+      <div class="col-7 reveal">
+        <form id="contactForm" class="card form" novalidate>
+          <div class="row">
+            <label class="field">
+              <span><span data-i18n="contact.name"></span><em>*</em><b class="err" data-err="name"></b></span>
+              <input name="name" type="text" autocomplete="off" />
+            </label>
+            <label class="field">
+              <span><span data-i18n="contact.email"></span><em>*</em><b class="err" data-err="email"></b></span>
+              <input name="email" type="email" autocomplete="off" />
+            </label>
+          </div>
+          <label class="field">
+            <span><span data-i18n="contact.company"></span></span>
+            <input name="company" type="text" autocomplete="off" />
+          </label>
+          <label class="field">
+            <span><span data-i18n="contact.message"></span><em>*</em><b class="err" data-err="message"></b></span>
+            <textarea name="message" rows="5"></textarea>
+          </label>
+          <div class="form-foot">
+            <p class="mono muted">hello.gravynt@gmail.com</p>
+            <button type="submit" class="btn btn-primary" id="submitBtn">
+              <span data-i18n="contact.submit"></span>
+              <span class="arrow">→</span>
+            </button>
+          </div>
+          <p class="form-error mono" id="formError" hidden></p>
+        </form>
+        <div class="card success" id="successCard" hidden>
+          <div class="success-mark">
+            <svg viewBox="0 0 52 52">
+              <circle cx="26" cy="26" r="24" fill="none" stroke="currentColor" stroke-width="2" stroke-opacity="0.4" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" class="circle"/>
+              <path d="M14 27 l8 8 l16 -18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" class="check"/>
+            </svg>
+          </div>
+          <p data-i18n="contact.success"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="ambient-grid footer-grid"></div>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a href="#top" class="brand">
+          <span class="dot-core"></span>
+          <img src="assets/gravynt-logo.png" alt="Gravynt" />
+        </a>
+        <p class="footer-tag" data-i18n="footer.tag"></p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#systems" data-i18n="nav.systems"></a>
+        <a href="#capabilities" data-i18n="nav.capabilities"></a>
+        <a href="#process" data-i18n="nav.process"></a>
+        <a href="#work" data-i18n="nav.work"></a>
+        <a href="#contact" data-i18n="nav.contact"></a>
+      </nav>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights"></span>
+        <span class="status"><span class="dot-core"></span> GRV-01 · online</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
